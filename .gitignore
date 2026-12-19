@@ -1,0 +1,20 @@
+# Managed by sharedkernel-repo baseline (sha256 0b430ba7b94de47ee8de55ae459a9a3b9213ac7752ae34d6cd6577eb50a64faf); change the baseline configuration instead of editing this file.
+.env
+.env.*
+!.env.example
+*.log
+*.tmp
+*.swp
+.DS_Store
+Thumbs.db
+.idea/
+.vs/
+[Bb]in/
+[Oo]bj/
+TestResults/
+*.user
+*.suo
+*.nupkg
+*.snupkg
+.worktrees/
+.tmp/

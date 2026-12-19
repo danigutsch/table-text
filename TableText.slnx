@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="src/TableText/TableText.csproj" />
+  <Project Path="tests/TableText.Tests/TableText.Tests.csproj" />
+</Solution>

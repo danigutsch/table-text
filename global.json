@@ -1,0 +1,10 @@
+{
+  "sdk": {
+    "version": "11.0.101",
+    "rollForward": "disable",
+    "errorMessage": "Install .NET SDK 11.0.101, the version that global.json pins."
+  },
+  "test": {
+    "runner": "Microsoft.Testing.Platform"
+  }
+}

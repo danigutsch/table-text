@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "baseline": {
+    "repositoryName": "table-text",
+    "files": [
+      {
+        "path": ".gitignore",
+        "profile": "gitignore-dotnet",
+        "overwriteExisting": false
+      },
+      {
+        "path": ".gitattributes",
+        "profile": "gitattributes",
+        "overwriteExisting": false
+      },
+      {
+        "path": ".editorconfig",
+        "profile": "editorconfig",
+        "overwriteExisting": false
+      }
+    ],
+    "defaultBranch": "main"
+  }
+}

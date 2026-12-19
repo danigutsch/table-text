@@ -1,0 +1,19 @@
+# Managed by sharedkernel-repo baseline (sha256 21d64ce6bf185dca0bd94a47a1b9c7e7a04710eeabc5575783407afd0b65cd4d); change the baseline configuration instead of editing this file.
+root = true
+
+[*]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+trim_trailing_whitespace = true
+indent_style = space
+indent_size = 4
+
+[*.{json,yml,yaml}]
+indent_size = 2
+
+[*.md]
+trim_trailing_whitespace = false
+
+[{Makefile,*.mk}]
+indent_style = tab

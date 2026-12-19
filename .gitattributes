@@ -1,0 +1,15 @@
+# Managed by sharedkernel-repo baseline (sha256 473b7a984e785da2e0247f74d2f0e99e91424d2ed7ab38ec9486d506e6ff507d); change the baseline configuration instead of editing this file.
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.bat text eol=crlf
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.ico binary
+*.pdf binary
+*.zip binary
+*.gz binary
+packages.lock.json text eol=lf merge=binary
+packages.*.lock.json text eol=lf merge=binary
