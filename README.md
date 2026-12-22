@@ -28,6 +28,7 @@ dotnet test
 | --- | --- |
 | `TextTable` | A table: its headers and rows. |
 | `MarkdownTable.Render` | Renders a table as Markdown. |
+| `CsvTable.Render` | Renders a table as CSV. |
 
 ## Contributing
 
